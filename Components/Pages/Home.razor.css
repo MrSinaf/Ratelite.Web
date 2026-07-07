@@ -1,15 +1,53 @@
 main {
-    display: flex;
-}
-
-header {
+    align-content: center;
     
-    h1 {
-        text-transform: uppercase;
-        margin: 0;
+    header {
+        margin: 20px 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        > img {
+            width: 100%;
+            max-width: 800px;
+
+            @media (max-width: 1100px) {
+                display: none;
+            }
+        }
+
+        > div {
+            text-align: right;
+
+            @media (max-width: 1100px) {
+                text-align: center;
+            }
+        }
+
+        h1 {
+            text-transform: uppercase;
+            margin: 0;
+        }
+
+        p {
+            color: #6e6e6e;
+            margin: 0;
+        }
+
+        @media (max-width: 1100px) {
+            justify-content: center;
+        }
+
+    }
+
+    > hr {
+        width: 50%;
     }
     
-    p {
-        margin: 0;
+    > a {
+        font-size: 1.5rem;
+        text-align: center;
+        display: block;
+        text-transform: uppercase;
     }
 }
